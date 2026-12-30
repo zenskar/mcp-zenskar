@@ -1,7 +1,7 @@
 {
   "name": "mcp-zenskar",
-  "version": "2.4.2",
-  "description": "Model Context Protocol (MCP) server for Zenskar API - customer management, invoicing, and billing operations",
+  "version": "2.4.3",
+  "description": "DEPRECATED: Zenskar MCP is now a hosted server. Connect to https://mcp.zenskar.com/mcp instead.",
   "type": "module",
   "main": "dist/server.mjs",
   "bin": {
@@ -56,12 +56,5 @@
     "node": ">=20.10.0"
   },
   "packageManager": "pnpm@11.1.2",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/zenskar/mcp-zenskar"
-  },
-  "bugs": {
-    "url": "https://github.com/zenskar/mcp-zenskar/issues"
-  },
-  "homepage": "https://github.com/zenskar/mcp-zenskar#readme"
+  "homepage": "https://docs.zenskar.com"
 }

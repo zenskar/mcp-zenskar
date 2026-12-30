@@ -75,6 +75,12 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
+      - name: Mark all versions as deprecated
+        if: ${{ !github.event.release.prerelease }}
+        run: npm deprecate mcp-zenskar "This package is deprecated. Zenskar MCP is now a hosted server, connect to https://mcp.zenskar.com/mcp instead."
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
       - name: Summary
         run: |
           TAG="latest"
